@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+dist/
+*-idle.webm
+*-idle.mp4
+*-idle.webp
+*-idle.html
